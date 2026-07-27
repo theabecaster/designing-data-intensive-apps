@@ -1,0 +1,21 @@
+{
+  "name": "designing-data-intensive-apps",
+  "version": "1.0.0",
+  "description": "Knowledge base from \"Designing Data-Intensive Applications\" by Martin Kleppmann. Use when applying Kleppmann's frameworks for replication, partitioning, transactions and isolation levels, consistency and consensus, batch and stream processing, storage engines, or data integration.",
+  "author": {
+    "name": "theabecaster",
+    "url": "https://github.com/theabecaster"
+  },
+  "repository": "https://github.com/theabecaster/designing-data-intensive-apps",
+  "keywords": [
+    "distributed-systems",
+    "databases",
+    "replication",
+    "partitioning",
+    "transactions",
+    "consensus",
+    "stream-processing",
+    "system-design"
+  ],
+  "homepage": "https://github.com/theabecaster/designing-data-intensive-apps"
+}
